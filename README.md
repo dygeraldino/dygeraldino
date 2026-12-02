@@ -1,81 +1,56 @@
-<h1 align="center">Hi there 👋, I'm Daniel</h1>
+<h1 align="center">Hi there, I'm Daniel</h1>
 
-<h3 align="center">Systems Engineering Student | Software Developer</h3>
+<h3 align="center">Systems Engineer | Backend & Full-Stack Developer</h3>
 
 <p align="center">
-  Building practical solutions with clean code, creativity, and a passion for technology.
+  Focused on backend development, containerized workflows, and end-to-end web & mobile apps.
+  <br />
+  <strong>Open to Software Engineering opportunities.</strong>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/dygeraldino" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:dygeraldino@uninorte.edu.co">
+    <img src="https://custom-icon-badges.demolab.com/badge/Email-0078D4?style=for-the-badge&logo=mail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
 <table>
   <tr>
-    <td><strong>Programming Languages</strong></td>
+    <td><strong>Languages</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=py,java,js,ts,dart" height="42" alt="Python, Java, JavaScript, TypeScript and Dart" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Frontend & Mobile</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,flutter" height="42" alt="HTML, CSS, React, Next.js and Flutter" />
+      <img src="https://skillicons.dev/icons?i=py,ts,js,java,dart" height="40" alt="Python, TypeScript, JavaScript, Java, Dart" />
     </td>
   </tr>
   <tr>
     <td><strong>Backend & Messaging</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,rabbitmq" height="42" alt="Node.js and RabbitMQ" />
+      <img src="https://skillicons.dev/icons?i=fastapi,nodejs,rabbitmq,postman" height="40" alt="FastAPI, Node.js, RabbitMQ, Postman" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" height="40" alt="Swagger" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Frontend & Mobile</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,vite,flutter,html,css" height="40" alt="React, Next.js, Vite, Flutter, HTML, CSS" />
     </td>
   </tr>
   <tr>
     <td><strong>Databases</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" height="42" alt="MongoDB, MySQL and PostgreSQL" />
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" height="40" alt="PostgreSQL, MySQL, MongoDB" />
     </td>
   </tr>
   <tr>
-    <td><strong>DevOps & Cloud</strong></td>
+    <td><strong>Containers, Orchestration & Tools</strong></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=docker,vercel" height="42" alt="Docker and Vercel" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>API Development</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=postman" height="42" alt="Postman" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" height="42" alt="Swagger" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>AI Assistants</strong></td>
-    <td>
-      <a href="https://chatgpt.com/" target="_blank">
-        <img src="https://api.iconify.design/logos/openai-icon.svg" width="42" height="42" alt="ChatGPT" />
-      </a>
-      &nbsp;&nbsp;
-      <a href="https://claude.ai/" target="_blank">
-        <img src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757" width="42" height="42" alt="Claude" />
-      </a>
-      &nbsp;&nbsp;
-      <a href="https://gemini.google.com/" target="_blank">
-        <img src="https://api.iconify.design/simple-icons/googlegemini.svg?color=%234285F4" width="42" height="42" alt="Google Gemini" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>IDEs & Editors</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=vscode" height="42" alt="Visual Studio Code" />
-      <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Apache_NetBeans_Logo.svg" height="42" alt="Apache NetBeans" />
-      <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/png/google-antigravity.png" height="42" alt="Google Antigravity" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Version Control</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github" height="42" alt="Git and GitHub" />
+      <img src="https://skillicons.dev/icons?i=kubernetes,docker,vercel,git,github" height="40" alt="Kubernetes, Docker, Vercel, Git, GitHub" />
     </td>
   </tr>
 </table>
