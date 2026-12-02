@@ -12,9 +12,8 @@
   <a href="https://linkedin.com/in/dygeraldino" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:dygeraldino@uninorte.edu.co">
-    <img src="https://custom-icon-badges.demolab.com/badge/Email-0078D4?style=for-the-badge&logo=mail&logoColor=white" alt="Email" />
-  </a>
+  <br />
+  <img src="https://custom-icon-badges.demolab.com/badge/dygeraldino%40uninorte.edu.co-0078D4?style=for-the-badge&logo=mail&logoColor=white" alt="Email" />
 </p>
 
 ---
